@@ -32,4 +32,36 @@ With this application the doctors and hospitals can report the details of the pa
 
 ![Tables and relation](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndarpp%20Table%20Relation%20View.PNG)
 
+![User Login](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20User%20Login%20Page.PNG)
 
+![Hospital Registration](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Hospital%20Registration.PNG)
+
+![Doctor Registration](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Doctor%20Registration.PNG)
+
+![Doctor / Hospital Dashboard](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Doctor%20Dashboard.PNG)
+
+![Doctor / Hospital Profile](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Doctor%20Profile.PNG)
+
+![Doctor / Hospital Settings ](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Doctor%20Settings.PNG)
+
+![Doctor / Hospital Patient Details Adding](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Doctor%20Patient%20Details%20Submit.PNG)
+
+![Doctor / Hospital List View ](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Doctor%20List%20View.PNG)
+
+![Doctor / Hospital Upload Files ](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Doctor%20Upload.PNG)
+
+![Doctor / Hospital View Uploaded Files ](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Doctor%20Upload%20List%20View.PNG)
+
+![Admin Login](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Admin%20Login.PNG)
+
+![Admin Profile](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Admin%20Profile.PNG)
+
+![Admin Settings](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Admin%20Settings.PNG)
+
+![]()
+
+![]()
+
+![]()
+
+![]()
