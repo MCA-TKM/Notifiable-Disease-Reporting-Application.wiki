@@ -1,0 +1,32 @@
+Welcome to the Notifiable Disease Reporting Application wiki!
+
+Its an **ANDROID & WEB** application to report details of patients reported with an epidemic. 
+This acts as an intermediate between doctors who runs small clinics or hospitals and the District medical officer. 
+With this application the doctors and hospitals can report the details of the patients in daily basis. The existing System is based on pen and paper and through mail. It will only have the number of cases reported. No details of patients is included in that and its is reported on weekly basis. So it will take time to flag a place or an area regarding this epidemic.With this app the medical officer can identify the current situation of each area in real time / daily basis.
+
+# ---Users of this System---
+*Admin(District Medical Office Personnel)
+*Doctors
+*Hospitals
+
+# Functions of Admin
+1. Activate / Deactivate Doctors or Hospitals
+2. View Submitted Data
+3. Export Submitted Data in an Excel Sheet
+4. View and Download Uploaded Report Files
+5. Manage Profile
+6. Change Password
+
+# Functions of Doctor
+1. Submit Daily Report of patients
+2. Upload Report Files 
+3. Manage Profile
+4. Change Password 
+
+# Functions of Hospital
+1. Submit Daily Report of patients
+2. Upload Report Files 
+3. Manage Profile
+4. Change Password
+
+
