@@ -30,3 +30,6 @@ With this application the doctors and hospitals can report the details of the pa
 4. Change Password
 
 
+![Tables and relation](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndarpp%20Table%20Relation%20View.PNG)
+
+
