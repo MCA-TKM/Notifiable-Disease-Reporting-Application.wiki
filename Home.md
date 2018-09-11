@@ -1,4 +1,4 @@
-Welcome to the Notifiable Disease Reporting Application wiki!
+Welcome to the # Notifiable Disease Reporting Application wiki!
 
 Its an **ANDROID & WEB** application to report details of patients reported with an epidemic. 
 This acts as an intermediate between doctors who runs small clinics or hospitals and the District medical officer. 
