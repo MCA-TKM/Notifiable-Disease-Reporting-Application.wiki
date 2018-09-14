@@ -69,5 +69,5 @@ With this application the doctors and hospitals can report the details of the pa
 
 ![Admin Export Submitted Data](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Admin%20Export%20Data.PNG)
 
-![Admin View Uploaded Report Files](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Admin%20View%20Upload%20Files.PNG)
+Admin View Uploaded Report Files](https://github.com/g1jeevan/KTU-Result-Analysis/blob/master/Web%20Front%20Design/ndrapp%20Admin%20View%20Upload%20Files.PNG)
 
