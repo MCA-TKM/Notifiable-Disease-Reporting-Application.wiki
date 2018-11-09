@@ -2,6 +2,7 @@ Welcome to the
 # Notifiable Disease Reporting Application wiki!
 
 Visit https://www.ndrapp.in
+Visit GIT HUB PAGE https://mca-tkm.github.io/Notifiable-Disease-Reporting-Application/
 
 Its an application to store details of patients reported with an epidemic. 
 This acts as an intermediate between doctors who runs small clinics or hospitals and the District medical officer. 
